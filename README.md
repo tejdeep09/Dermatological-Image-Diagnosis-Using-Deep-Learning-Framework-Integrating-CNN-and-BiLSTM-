@@ -1,13 +1,12 @@
 # Dermatological-Image-Diagnosis-Using-Deep-Learning-Framework-Integrating-CNN-and-BiLSTM-
 Dermatological Image Diagnosis Using Deep Learning Framework Integrating CNN and BiLSTM  
 📘 COMPLETE REVIEW 
+ 
  Title
+  We are here to present our project titled ‘Skin Disease Detection Using Convolutional Neural Networks (CNNs)’.
 
-
-We are here to present our project titled ‘Skin Disease Detection Using Convolutional Neural Networks (CNNs)’.
-
-Our team members are BN Pavan, Dasu Munemma, Mannuru Tejdeep, Karanam Shivaji, and Md Nazish.
-This project is carried out under the guidance of Mr. M. Manivannan, Dept. of CSE.”
+  Our team members are BN Pavan, Dasu Munemma, Mannuru Tejdeep, Karanam Shivaji, and Md Nazish.
+  This project is carried out under the guidance of Mr. M. Manivannan, Dept. of CSE.”
 
 
 ---
